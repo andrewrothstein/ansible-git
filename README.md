@@ -6,6 +6,26 @@ Installs and configures git.
 On Linux it installs a global configuration /etc/gitconfig
 On OSX it installs ~/.gitconfig
 
+Installation
+------------
+
+From git, without contacting Ansible Galaxy. Add this to your `requirements.yml` and run `ansible-galaxy role install -r requirements.yml`:
+
+```yml
+- name: andrewrothstein.git
+  src: https://github.com/andrewrothstein/ansible-git.git
+  scm: git
+  version: <commit sha>
+```
+
+Use the commit of the [release](https://github.com/andrewrothstein/ansible-git/tags) you want. A tag name also works, but a tag can be moved and a commit cannot.
+
+From Ansible Galaxy:
+
+```sh
+ansible-galaxy role install andrewrothstein.git
+```
+
 Requirements
 ------------
 
