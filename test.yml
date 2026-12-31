@@ -19,7 +19,7 @@
     - role: '{{ playbook_dir }}'
   tasks:
     - name: Executing 'git config -l'
-      ansible.builtin.command: git config -l
+      ansible.builtin.command: git config -l  # noqa: command-instead-of-module
       changed_when: false
       register: git_config_test
     - name: Output of 'git config -l'
